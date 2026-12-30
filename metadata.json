@@ -1,0 +1,6 @@
+{
+  "name": "Ritmo",
+  "description": "Diario personal discreto de hábitos y bienestar con estilo Material 3 Expressive, estadísticas detalladas, logros, bóveda privada, notificaciones y diorama interactivo 3D del clima.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

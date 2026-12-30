@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Ritmo</string>
+    <string name="notif_channel_reminders_name">Recordatorios diarios</string>
+    <string name="notif_channel_reminders_desc">Avisos discretos y motivadores para mantener tu racha</string>
+    <string name="notif_action_rest_day">Día 0</string>
+    <string name="notif_action_open">Registrar</string>
+    <string name="notif_action_snooze">Posponer 2h</string>
+    <string name="cd_add_entry">Registrar nueva entrada</string>
+    <string name="cd_open_weather">Abrir refugio interactivo del clima</string>
+    <string name="cd_back">Volver</string>
+    <string name="cd_close">Cerrar</string>
+    <string name="cd_delete">Eliminar</string>
+    <string name="cd_edit">Editar</string>
+    <string name="cd_refresh_weather">Actualizar clima</string>
+    <string name="cd_lock_app">Bloquear aplicación</string>
+    <string name="cd_vault_photo">Foto privada en bóveda</string>
+</resources>
